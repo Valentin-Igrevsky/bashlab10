@@ -1,6 +1,6 @@
 {
-  "verified_at": "2026-12-18T12:01:40.722596+00:00",
-  "mode": "prepublication",
+  "verified_at": "2026-12-18T12:07:24.812911+00:00",
+  "mode": "complete",
   "passed": true,
   "checks": [
     {
@@ -106,11 +106,18 @@
       "passed": true,
       "detail": {
         "missing": [],
-        "pending_publication": [
-          "evidence/gist.json",
-          "evidence/repository.json"
-        ]
+        "pending_publication": []
       }
+    },
+    {
+      "check": "publication metadata",
+      "passed": true,
+      "detail": "Actual repository and Gist metadata saved"
+    },
+    {
+      "check": "published report snapshot",
+      "passed": true,
+      "detail": "Local report matches the downloaded Gist revision at the recorded verification time"
     }
   ]
 }

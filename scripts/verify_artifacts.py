@@ -126,6 +126,9 @@ if not prepublish:
     check("publication metadata", repository["name"] == "bashlab10" and
           repository["defaultBranchRef"]["name"] == "develop" and gist["id"] and
           gist["url"].startswith("https://gist.github.com/"), "Actual repository and Gist metadata saved")
+    check("published report snapshot", gist.get("verified_report_sha256") ==
+          hashlib.sha256((ROOT / "report-lab10.md").read_bytes()).hexdigest(),
+          "Local report matches the downloaded Gist revision at the recorded verification time")
 
 result = {"verified_at": datetime.now(timezone.utc).isoformat(),
           "mode": "prepublication" if prepublish else "complete",
