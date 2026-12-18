@@ -1,0 +1,151 @@
+{
+  "indexed_at": "2026-12-18T11:59:51.330283+00:00",
+  "scope": "Downloaded records and local observations; hashes fix this laboratory snapshot, not remote authenticity",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119977.json",
+      "file": "evidence/sources/CVE-2026-119977.json",
+      "kind": "CVE primary record",
+      "sha256": "be23be2ea854f1ec5b21007b0878c91e6ad001e7f3a4ef5ea66349050580f3ba",
+      "bytes": 13211
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/60xxx/CVE-2026-60137.json",
+      "file": "evidence/sources/CVE-2026-60137.json",
+      "kind": "CVE primary record",
+      "sha256": "46bef8276ec6213c38af4d49a868d6e4426c25a98dac6b2744fb6b12878ca4c4",
+      "bytes": 6893
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/63xxx/CVE-2026-63030.json",
+      "file": "evidence/sources/CVE-2026-63030.json",
+      "kind": "CVE primary record",
+      "sha256": "ab19e744cce5316c878a6e288c6ae7a93f7cd2187ec353aa5a5d4feab641ad45",
+      "bytes": 6413
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/87xxx/CVE-2026-87902.json",
+      "file": "evidence/sources/CVE-2026-87902.json",
+      "kind": "CVE primary record",
+      "sha256": "d28db2c55a2acf2222b7cb4b41c82b475af8de4e27b3c365fbb2c4b388989cb7",
+      "bytes": 6158
+    },
+    {
+      "url": "https://wordpress.org/download/",
+      "file": "evidence/sources/wordpress-download.html",
+      "kind": "vendor version page",
+      "sha256": "d0fbfca0d2eb10f2ef9f2e5e0ce2aa02f89b290b38a2f1bf2e780e9d8cae7813",
+      "bytes": 168535
+    },
+    {
+      "url": "https://tripadvisor.mediaroom.com/us-privacy-policy",
+      "file": "evidence/sources/tripadvisor-privacy.html",
+      "kind": "reference privacy statement",
+      "sha256": "bf7f87a6e33c41c933f3f4dc5cd1cc2f135d3a1841bc2e16e1240fec35f30003",
+      "bytes": 122074
+    },
+    {
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "file": "evidence/sources/cisa-kev.json",
+      "kind": "CISA KEV primary catalog",
+      "sha256": "22aede28b1f50d9777764f26cae388f66c6c788e043e532932716de414e3e46c",
+      "bytes": 1986309
+    },
+    {
+      "url": "https://www.tripadvisor.com/RegistrationController",
+      "file": "evidence/reference/login.txt",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:50:19.572580+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.tripadvisor.com/RegistrationController",
+      "file": "evidence/reference/login.png",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:50:19.572580+00:00",
+      "sha256": "9df937bcbeb027e686ca3a6c07b7d349084b53351bc3bca357326428a4239f31",
+      "bytes": 41308
+    },
+    {
+      "url": "https://www.tripadvisor.com/MemberForgotPassword",
+      "file": "evidence/reference/recovery.txt",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:50:23.537038+00:00",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "url": "https://www.tripadvisor.com/MemberForgotPassword",
+      "file": "evidence/reference/recovery.png",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:50:23.537038+00:00",
+      "sha256": "b59c1c8ed0cd45892c8c9ba67b275a69af366e5cb9945717cf1ab72741f43221",
+      "bytes": 40998
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/510",
+      "file": "evidence/reference/help.txt",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:50:26.337201+00:00",
+      "sha256": "5020e738e6ddbe174b645de6e84c98989b9886a1aef96af23ef5770a6900a776",
+      "bytes": 2190
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/510",
+      "file": "evidence/reference/help.png",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:50:26.337201+00:00",
+      "sha256": "c833a82094f955bc7bff4d86a6c8ec20afe862eb748109673d16360e4defb7a7",
+      "bytes": 101360
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103",
+      "file": "evidence/reference/help-103.txt",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:51:06.505324+00:00",
+      "sha256": "f7eda2e73caa12e805844c55d05f948f3542d4f255aef0d9241997760295e288",
+      "bytes": 774
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103",
+      "file": "evidence/reference/help-103.png",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:51:06.505324+00:00",
+      "sha256": "2ec99cecb14445b51e4f5346fa6e8314fba45543156afbf09666175e3e9ab6e3",
+      "bytes": 13325
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/498",
+      "file": "evidence/reference/help-498.txt",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:53:00.189239+00:00",
+      "sha256": "2b7a6bc18d0e965ed75cbc3bfad0159926b4b15e7af909ab3b97d0f6ba8f9d96",
+      "bytes": 3367
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/498",
+      "file": "evidence/reference/help-498.png",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:53:00.189239+00:00",
+      "sha256": "5f88693a574f5898672e2a0acf0d49787b782ff2eac95111771595b8820f1812",
+      "bytes": 125438
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/520",
+      "file": "evidence/reference/help-520.txt",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:53:06.402173+00:00",
+      "sha256": "6c4b4f4edc1ba4e8df6b4f8022eb7041a59fadcdc82ddf30f5a547aa8b528105",
+      "bytes": 2710
+    },
+    {
+      "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/520",
+      "file": "evidence/reference/help-520.png",
+      "kind": "local browser observation",
+      "observed_at": "2026-12-18T11:53:06.402173+00:00",
+      "sha256": "9ffa320b11f3297bda0d2433901831f90479d1c0d0a239c67a21c5deb49cacce",
+      "bytes": 121096
+    }
+  ]
+}

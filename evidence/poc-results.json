@@ -1,0 +1,53 @@
+{
+  "executed_at": "2026-12-18T11:50:48.997538+00:00",
+  "scope": "in-memory teaching models, not WordPress exploits or production findings",
+  "runtime": {
+    "python": "3.14.10",
+    "jinja2": "3.1.6",
+    "sqlite": "3.54.1"
+  },
+  "cases": [
+    {
+      "cwe": "CWE-89",
+      "payload": "101' OR '1'='1",
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "after": [],
+      "normal_after": [
+        [
+          1
+        ]
+      ],
+      "passed": true
+    },
+    {
+      "cwe": "CWE-1336",
+      "payload": "{{7*7}}",
+      "before": "<p>49</p>",
+      "after": "<p>{{7*7}}</p>",
+      "autoescape_enabled": true,
+      "passed": true
+    },
+    {
+      "cwe": "CWE-639",
+      "actor_id": 101,
+      "requested_booking": 2,
+      "before": [
+        2,
+        202
+      ],
+      "after": null,
+      "own_booking_after": [
+        1,
+        101
+      ],
+      "passed": true
+    }
+  ]
+}

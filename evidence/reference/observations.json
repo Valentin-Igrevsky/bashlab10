@@ -1,0 +1,334 @@
+[
+  {
+    "name": "login",
+    "requested_url": "https://www.tripadvisor.com/RegistrationController",
+    "observed_at": "2026-12-18T11:50:19.572580+00:00",
+    "url": "https://www.tripadvisor.com/RegistrationController",
+    "title": "tripadvisor.com",
+    "inputs": [],
+    "links": []
+  },
+  {
+    "name": "recovery",
+    "requested_url": "https://www.tripadvisor.com/MemberForgotPassword",
+    "observed_at": "2026-12-18T11:50:23.537038+00:00",
+    "url": "https://www.tripadvisor.com/MemberForgotPassword",
+    "title": "tripadvisor.com",
+    "inputs": [],
+    "links": []
+  },
+  {
+    "name": "help",
+    "requested_url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/510",
+    "observed_at": "2026-12-18T11:50:26.337201+00:00",
+    "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/510",
+    "title": "Tripadvisor Help Center",
+    "inputs": [
+      {
+        "name": "",
+        "placeholder": "Search help topics",
+        "type": "text"
+      }
+    ],
+    "links": [
+      {
+        "text": "Help with sign in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103"
+      },
+      {
+        "text": "Become a Tripadvisor member",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/498"
+      },
+      {
+        "text": "profile page.",
+        "url": "https://www.tripadvisor.com/Profile"
+      }
+    ]
+  },
+  {
+    "name": "help-103",
+    "requested_url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103",
+    "observed_at": "2026-12-18T11:51:06.505324+00:00",
+    "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103",
+    "title": "Tripadvisor Help Center",
+    "inputs": [
+      {
+        "name": "",
+        "placeholder": "Search help topics",
+        "type": "text"
+      }
+    ],
+    "links": [
+      {
+        "text": "Help with sign in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103"
+      },
+      {
+        "text": "Help with sign in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103"
+      },
+      {
+        "text": "Email about my password changing",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/512"
+      },
+      {
+        "text": "Reset my password",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/520"
+      },
+      {
+        "text": "Trouble signing in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/523"
+      }
+    ]
+  },
+  {
+    "name": "help-498",
+    "requested_url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/498",
+    "observed_at": "2026-12-18T11:53:00.189239+00:00",
+    "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/498",
+    "title": "Tripadvisor Help Center",
+    "inputs": [
+      {
+        "name": "",
+        "placeholder": "Search help topics",
+        "type": "text"
+      },
+      {
+        "name": "ot-group-id-IAB2V2_1",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "ot-group-id-V2STACK42",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "ot-group-id-ISF2V2_1",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "ot-group-id-ISF2V2_2",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "vendor-search-handler",
+        "placeholder": "Search…",
+        "type": "text"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      }
+    ],
+    "links": [
+      {
+        "text": "Help with sign in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103"
+      },
+      {
+        "text": "Close my member account",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/510"
+      }
+    ]
+  },
+  {
+    "name": "help-520",
+    "requested_url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/520",
+    "observed_at": "2026-12-18T11:53:06.402173+00:00",
+    "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/520",
+    "title": "Tripadvisor Help Center",
+    "inputs": [
+      {
+        "name": "",
+        "placeholder": "Search help topics",
+        "type": "text"
+      },
+      {
+        "name": "ot-group-id-IAB2V2_1",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "ot-group-id-V2STACK42",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "switch",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "ot-group-id-ISF2V2_1",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "ot-group-id-ISF2V2_2",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "vendor-search-handler",
+        "placeholder": "Search…",
+        "type": "text"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      },
+      {
+        "name": "",
+        "placeholder": "",
+        "type": "checkbox"
+      }
+    ],
+    "links": [
+      {
+        "text": "Help with sign in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103"
+      },
+      {
+        "text": "Help with sign in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103"
+      },
+      {
+        "text": "Email about my password changing",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/512"
+      },
+      {
+        "text": "change your password",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/articles/520"
+      },
+      {
+        "text": "Help with sign in",
+        "url": "https://www.tripadvisorsupport.com/en-US/hc/traveler/categories/103"
+      }
+    ]
+  }
+]

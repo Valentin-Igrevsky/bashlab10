@@ -1,0 +1,116 @@
+{
+  "verified_at": "2026-12-18T12:01:40.722596+00:00",
+  "mode": "prepublication",
+  "passed": true,
+  "checks": [
+    {
+      "check": "risk IDs",
+      "passed": true,
+      "detail": "17 unique, stable project risks"
+    },
+    {
+      "check": "score arithmetic",
+      "passed": true,
+      "detail": "5x5 scales and products"
+    },
+    {
+      "check": "risk accountability",
+      "passed": true,
+      "detail": "Each risk has rationale, business effect, strategy, owner, due date and acceptance criterion"
+    },
+    {
+      "check": "residual targets",
+      "passed": true,
+      "detail": "Targets are limited and explicitly unverified in a live product"
+    },
+    {
+      "check": "CSV matches JSON",
+      "passed": true,
+      "detail": "All exported fields match"
+    },
+    {
+      "check": "report matrix",
+      "passed": true,
+      "detail": "The standalone and report matrices contain identical rows"
+    },
+    {
+      "check": "assignment coverage",
+      "passed": true,
+      "detail": "8 tasks and 8 analytical sections"
+    },
+    {
+      "check": "chosen tools",
+      "passed": true,
+      "detail": "Full requested toolchain is present"
+    },
+    {
+      "check": "published CVEs in period",
+      "passed": true,
+      "detail": "All selected CVEs were published within the assessment year"
+    },
+    {
+      "check": "CVE IDs and primary records",
+      "passed": true,
+      "detail": "4 distinct primary CVE records"
+    },
+    {
+      "check": "KEV matches",
+      "passed": true,
+      "detail": "All 4 CVEs are present in the saved official KEV catalog"
+    },
+    {
+      "check": "target CMS applicability",
+      "passed": true,
+      "detail": "WordPress 7.2 outside selected record ranges; affected=[]"
+    },
+    {
+      "check": "vendor version snapshot",
+      "passed": true,
+      "detail": "Saved vendor page names 7.2"
+    },
+    {
+      "check": "source snapshot hashes",
+      "passed": true,
+      "detail": {
+        "checked": 19,
+        "mismatches": []
+      }
+    },
+    {
+      "check": "reference limitations documented",
+      "passed": true,
+      "detail": "Unavailable direct forms are not presented as observed login behavior"
+    },
+    {
+      "check": "reference help evidence",
+      "passed": true,
+      "detail": "Registration and recovery descriptions captured from official help in a browser"
+    },
+    {
+      "check": "three local PoCs",
+      "passed": true,
+      "detail": "Attacks blocked after fixes; normal SQL and authorized object access retained"
+    },
+    {
+      "check": "Markdown fences: report-lab10.md",
+      "passed": true,
+      "detail": "Balanced code fences"
+    },
+    {
+      "check": "Markdown fences: README.md",
+      "passed": true,
+      "detail": "Balanced code fences"
+    },
+    {
+      "check": "repository artifact links",
+      "passed": true,
+      "detail": {
+        "missing": [],
+        "pending_publication": [
+          "evidence/gist.json",
+          "evidence/repository.json"
+        ]
+      }
+    }
+  ]
+}
